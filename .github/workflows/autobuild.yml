@@ -48,7 +48,7 @@ jobs:
         arch: [x86_64, mips_24kc, mipsel_24kc, aarch64_cortex-a53, aarch64_cortex-a72, aarch64_generic]
     steps:
       - name: Checkout Repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           ref: main
 
@@ -109,7 +109,7 @@ jobs:
       contents: write
     steps:
       - name: Checkout gh-pages Branch
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           ref: gh-pages
           lfs: false
@@ -166,7 +166,7 @@ jobs:
       pages: write
     steps:
       - name: Checkout gh-pages Branch
-        uses: actions/checkout@v4
+        uses: actions/checkout@v5
         with:
           ref: gh-pages
           lfs: true
